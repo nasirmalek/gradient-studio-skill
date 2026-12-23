@@ -1,0 +1,12 @@
+{
+  "name": "Acme",
+  "kind": "product",
+  "mode": "poster",
+  "style": "glow",
+  "colors": ["#7fa6ff", "#ff7ac8", "#ff8a1f"],
+  "background": "light",
+  "tag": "NEW",
+  "headline": "Ship faster\nwith Acme",
+  "subline": "acme.example",
+  "highlight": [{"text": "faster", "color": "#3d63ff"}]
+}
